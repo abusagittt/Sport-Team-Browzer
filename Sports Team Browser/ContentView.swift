@@ -68,3 +68,9 @@ struct LeagueRow: View {
         .padding(.vertical, 4)
     }
 }
+
+#Preview {
+    ContentView()
+}
+
+}
